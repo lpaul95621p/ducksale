@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy premium Kuttandan ducks locally. Fast delivery and high-quality Chara/Chembally ducks.">
+    <title>Premium Kuttandan Ducks | Fresh Local Delivery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Hero Section -->
+        <header class="hero-section">
+            <div class="image-wrapper">
+                <img src="img/duck.png" alt="High Quality Kuttandan Duck" class="hero-image">
+                <div class="hero-overlay">
+                    <h1>Premium Kuttandan Ducks</h1>
+                    <p>Direct from the waters of Kerala</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Product Details -->
+        <main class="content-section">
+            <div class="details-card">
+                <div class="price-row">
+                    <span class="label">Price per duck</span>
+                    <span class="value">₹400 / piece</span>
+                </div>
+                <div class="price-row">
+                    <span class="label">Delivery charge</span>
+                    <span class="value">₹10 / km</span>
+                </div>
+                <p class="description">
+                    We supply top-quality, healthy Kuttandan ducks (Chara & Chembally breed), known for their excellent meat and egg production. Perfect for your farm or dining table.
+                </p>
+            </div>
+
+            <!-- Order Calculator -->
+            <div class="order-card">
+                <h2>Calculate Your Order</h2>
+                
+                <div class="input-group">
+                    <label for="duck-quantity">Quantity (Pieces)</label>
+                    <input type="number" id="duck-quantity" min="1" value="1" placeholder="E.g., 5">
+                </div>
+
+                <div class="input-group">
+                    <label for="delivery-distance">Delivery Distance (Km)</label>
+                    <input type="number" id="delivery-distance" min="0" value="0" placeholder="E.g., 10">
+                </div>
+
+                <div class="total-breakdown">
+                    <div class="breakdown-row">
+                        <span>Ducks Total:</span>
+                        <span id="ducks-cost">₹400</span>
+                    </div>
+                    <div class="breakdown-row">
+                        <span>Delivery Total:</span>
+                        <span id="delivery-cost">₹0</span>
+                    </div>
+                    <div class="breakdown-row grand-total">
+                        <span>Total Amount:</span>
+                        <span id="grand-total">₹400</span>
+                    </div>
+                </div>
+
+                <button id="order-btn" class="whatsapp-btn">
+                    <svg class="wa-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Free 6.x.x by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157.1zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-2.1-3.6 2.1-3.5 7.4-14 2.8-5.5 1.4-10.4-.9-13.9-2.3-3.7-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" fill="currentColor"/></svg>
+                    Order on WhatsApp
+                </button>
+            </div>
+        </main>
+        
+        <footer class="site-footer">
+            <p>&copy; 2026 Kuttandan Duck Sales. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
